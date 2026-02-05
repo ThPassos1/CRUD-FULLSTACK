@@ -1,0 +1,209 @@
+.user-list-page-container {
+  width: 100%;
+  padding: 0 40px; 
+  display: flex;
+  flex-direction: column;
+}
+
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 24px 0;
+}
+
+.page-title {
+  margin: 0 !important;
+  color: #101a30 !important;
+  font-weight: bold !important;
+}
+
+.search-section {
+  margin-bottom: 20px;
+}
+
+
+.search-input-field {
+  width: 350px !important;
+  border-radius: 8px !important;
+  height: 45px !important;
+}
+
+
+.user-list-card {
+  border-radius: 12px !important;
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05) !important;
+  background-color: #fff !important;
+  padding: 40px 30px 100px 30px !important; 
+  margin-bottom: 30px;
+  position: relative;
+  min-height: 500px;
+}
+
+
+.custom-table .ant-table-thead > tr > th {
+  background-color: #101a30 !important;
+  color: white !important;
+  height: 55px;
+  border: none !important;
+}
+
+.custom-table .ant-table-thead > tr > th:first-child {
+  border-top-left-radius: 12px !important;
+  border-bottom-left-radius: 12px !important;
+  padding-left: 25px !important;
+}
+
+.custom-table .ant-table-thead > tr > th:last-child {
+  border-top-right-radius: 12px !important;
+  border-bottom-right-radius: 12px !important;
+  padding-right: 25px !important;
+}
+
+
+.custom-table .ant-table-tbody > tr > td {
+  padding: 18px 25px !important; 
+  background-color: #f0f2f5 !important; 
+  border: none !important;
+  transition: all 0.3s ease;
+}
+
+.custom-table .ant-table {
+  border-collapse: separate !important;
+  border-spacing: 0 10px !important;
+  margin-top: -10px;
+}
+
+.custom-table .ant-table-tbody > tr:first-child > td {
+  transform: translateY(10px); 
+}
+
+.custom-table .ant-table-tbody > tr > td:first-child {
+  border-top-left-radius: 10px !important;
+  border-bottom-left-radius: 10px !important;
+}
+
+.custom-table .ant-table-tbody > tr > td:last-child {
+  border-top-right-radius: 10px !important;
+  border-bottom-right-radius: 10px !important;
+}
+
+.custom-table .ant-table-tbody > tr:hover > td {
+  background-color: #e6e9ed !important;
+}
+
+
+.custom-footer {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  right: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.active-page-indicator {
+  background: #00b5ad;
+  color: #fff;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+
+.action-icon {
+  font-size: 18px;
+  cursor: pointer;
+  margin-left: 15px;
+}
+.action-icon.view { color: #00b5ad; }
+.action-icon.edit, .action-icon.delete { color: #101a30; }
+
+
+.btn-cadastrar-user {
+  background-color: #00b5ad !important;
+  border-color: #00b5ad !important;
+  height: 45px !important;
+  border-radius: 8px !important;
+  padding: 0 25px !important;
+  font-weight: 600 !important;
+}
+
+
+.drawer-divider {
+  margin-top: 0 !important;
+  margin-bottom: 20px !important;
+}
+
+.drawer-divider .ant-divider-inner-text {
+  font-size: 12px !important;
+  color: #8c8c8c !important;
+  font-weight: 600 !important;
+  padding-left: 0 !important;
+}
+
+.field-label {
+  display: block;
+  font-size: 12px !important;
+  color: #8c8c8c !important;
+  margin-bottom: 4px;
+}
+
+.field-value {
+  font-size: 14px !important;
+  color: #101a30 !important;
+  font-weight: 700 !important;
+}
+
+.ant-drawer-title {
+  font-size: 18px !important;
+  color: #101a30 !important;
+}
+
+.ant-table, .ant-table-container, .ant-table-content {
+  background: transparent !important;
+}
+
+
+.confirm-delete-modal .ant-modal-content {
+  border-radius: 12px !important;
+  padding: 40px 30px !important;
+  text-align: center;
+}
+
+
+.confirm-delete-modal .ant-modal-close {
+  display: none !important;
+}
+
+.btn-modal-cancel {
+  width: 100px !important;
+  height: 40px !important;
+  border-radius: 8px !important;
+  border: 1px solid #d9d9d9 !important;
+  color: #101a30 !important;
+  font-weight: 600 !important;
+}
+
+.btn-modal-confirm {
+  width: 100px !important;
+  height: 40px !important;
+  border-radius: 8px !important;
+  background-color: #00b5ad !important;
+  border-color: #00b5ad !important;
+  color: white !important;
+  font-weight: 600 !important;
+}
+
+.btn-modal-confirm:hover {
+  background-color: #009e98 !important;
+  border-color: #009e98 !important;
+}
